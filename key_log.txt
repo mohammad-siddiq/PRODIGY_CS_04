@@ -1,0 +1,2 @@
+[Key.shift]H[Key.shift]ello123[Key.esc]hello123
+[Key.esc]hello123[Key.esc]
